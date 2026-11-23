@@ -1,0 +1,21 @@
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/
+
+# Local build and test output
+bin/
+dist/
+tmp/
+coverage.out
+*.test
+*.prof
+*.pprof
+*.log
+
+# Local configuration and credentials
+.env
+.env.*
+certs/local/
+
+# Keep go.sum, buf.lock, and generated code under gen/ in version control.
